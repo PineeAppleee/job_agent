@@ -1,0 +1,12 @@
+EDIT THIS FILE with your real details. The agent only uses what you write here
+(it is told not to invent anything).
+
+Name: Your Name
+Location: Mysuru, India
+Target roles: Junior Python Developer, AI/ML Engineer (entry level)
+Experience: 1 year / fresher
+Skills: Python, SQL, REST APIs, Git, (add yours)
+Projects:
+- Project 1: one line on what you built and the tech used
+- Project 2: one line
+Education: B.E. in ..., College name, year

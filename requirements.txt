@@ -1,0 +1,6 @@
+requests
+pydantic>=2
+streamlit
+python-dotenv
+pandas
+pytest

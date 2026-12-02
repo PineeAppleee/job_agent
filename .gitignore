@@ -1,0 +1,8 @@
+.env
+agent.db
+outbox/
+__pycache__/
+.pytest_cache/
+labels.csv
+venv/
+.DS_Store
